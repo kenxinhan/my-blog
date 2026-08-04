@@ -195,8 +195,9 @@ body {
 }
 
 .prose pre {
-  background-color: #0f172a;
-  color: #e2e8f0;
+  background-color: #f7f9fc;
+  color: #1f2937;
+  border: 1px solid var(--border);
   padding: 1rem 1.25rem;
   border-radius: 8px;
   overflow-x: auto;
