@@ -1,6 +1,8 @@
 <script setup lang="ts">
 const navLinks = [
   { to: '/', label: '首页' },
+  { to: '/category/生活', label: '生活' },
+  { to: '/category/开发', label: '开发' },
   { to: '/about', label: '关于' },
 ]
 </script>
@@ -18,8 +20,10 @@ const navLinks = [
       </div>
     </header>
 
-    <main class="container main">
-      <slot />
+    <main class="main">
+      <div class="container main-inner">
+        <slot />
+      </div>
     </main>
 
     <footer class="footer">
@@ -63,9 +67,10 @@ body {
 }
 
 .layout {
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .container {
@@ -120,7 +125,12 @@ body {
 
 .main {
   flex: 1;
+  min-height: 0;
+  overflow-y: auto;
   width: 100%;
+}
+
+.main-inner {
   padding-top: 48px;
   padding-bottom: 64px;
 }
